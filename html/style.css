@@ -141,6 +141,39 @@
         text-transform: uppercase;
         letter-spacing: 1px;
     }
+
+    div.tile {
+        margin-left: 25%;
+        margin-right: 25%;
+        text-align: center;
+        color: white;
+        margin-top: 12px;
+        margin-bottom: 12px;
+        border-radius: 4px;
+        font-size: 24px;
+        padding: 12px;
+        text-shadow: -2px -2px 2px black;
+    }
+
+    .tile div {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    img {
+        margin-left: 25%;
+        margin-right: 25%;
+        width: 50%;
+        border-radius: 4px;
+    }
+
+    img.float {
+        float: left;
+        width: 10%;
+        margin-right: 2%;
+    }
 }
 
 @media screen and (max-device-width: 768px) {

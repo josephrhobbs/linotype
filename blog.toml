@@ -37,4 +37,5 @@ include = [
     "sprout.pdf",
     "towards-convex-calibration.pdf",
     "robust-plane-fitting.pdf",
+    "plenoptic-poster.png",
 ]
